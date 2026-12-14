@@ -1,0 +1,196 @@
+=== Python dependency consistency (exit 0; expected 0) ===
+No broken requirements found.
+
+
+=== Strict typecheck and all tests (exit 0; expected 0) ===
+
+> contract-probe@0.1.1 check
+> npm run typecheck && npm test
+
+
+> contract-probe@0.1.1 typecheck
+> tsc --noEmit
+
+
+> contract-probe@0.1.1 test
+> node --test test/*.test.ts
+
+✔ CLI reports equality with exit code zero (103.6359ms)
+✔ CLI distinguishes operational errors and invalid flags (344.4098ms)
+✔ CLI writes actual cross-runtime findings and exits one (539.8356ms)
+✔ finds acceptance differences with original input evidence (2.1651ms)
+✔ detects changed output even when both accept (0.2983ms)
+✔ compares booleans and numbers by JSON type (0.1843ms)
+✔ ignores object key order, preserves array order (0.8871ms)
+✔ does not compare wording of rejection errors (0.2501ms)
+✔ isolates input mutation from evidence and the other validator (0.2559ms)
+✔ validator crashes are operational errors (0.4553ms)
+✔ rejects missing batch results (0.1786ms)
+✔ rejects non-JSON validator output (0.2211ms)
+✔ requires unique case names (0.2396ms)
+✔ empty corpus reports zero checks without claiming equivalence (0.2071ms)
+✔ rejects invalid comparison configuration before executing validators (0.2594ms)
+✔ rejects malformed or incomplete adapter outcomes (0.4428ms)
+✔ retains a snapshot when callers mutate case metadata during validation (0.1426ms)
+✔ snapshots adapter outcomes before running the other validator (0.1355ms)
+✔ distinguishes missing fields from explicit null (0.0991ms)
+✔ ignores object prototypes and key order within the supported JSON subset (0.1422ms)
+✔ treats negative zero as zero (0.097ms)
+✔ rejects accessors without invoking them (0.1231ms)
+✔ rejects non-enumerable fields, symbols and decorated arrays (0.1452ms)
+✔ rejects inputs that would silently change during transport (0.1762ms)
+✔ real Zod and Pydantic reproduce the documented cross-runtime differences (583.5842ms)
+✔ explicitly aligned strict schemas agree on the same corpus (295.3877ms)
+✔ README custom-schema snippets match the shipped, typechecked examples (2.6219ms)
+✔ README custom-schema example produces its documented result (565.6822ms)
+✔ documentation links resolve to files included in the repository (9.4757ms)
+✔ real Pydantic JSON-mode coercion, rejection and extra-field stripping (555.7829ms)
+✔ missing Python executable is an operational failure (8.5006ms)
+✔ missing schema fails rather than becoming a validation rejection (233.7287ms)
+✔ missing exported symbol is an operational failure (267.9975ms)
+✔ bounded Python execution terminates a stuck schema (211.6638ms)
+✔ Python adapter validates options including the supported timer range (0.6089ms)
+✔ Python adapter rejects unsupported inputs before JSON transport (0.2616ms)
+✔ Pydantic serializers execute exactly once for each accepted input (272.2843ms)
+✔ Python import and validation print statements do not corrupt the protocol (248.6941ms)
+✔ Python custom validator implementation errors are operational failures (256.1439ms)
+✔ Python non-finite serialized outputs fail instead of silently becoming null (255.3282ms)
+✔ Python response output limits terminate excessively noisy schemas (754.3404ms)
+✔ Zod adapter forwards async schema results and failures (1.6686ms)
+✔ real asynchronous Zod transforms are awaited (1.6473ms)
+✔ Zod adapter rejects non-JSON inputs and successful outputs when used directly (0.7366ms)
+✔ Zod adapter does not hide exceptions from refinements (0.1635ms)
+ℹ tests 45
+ℹ suites 0
+ℹ pass 45
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3236.6589
+
+
+=== Coverage command (exit 0; expected 0) ===
+
+> contract-probe@0.1.1 test:coverage
+> node --experimental-test-coverage --test-coverage-include=src/**/*.ts --test test/*.test.ts
+
+✔ CLI reports equality with exit code zero (108.3949ms)
+✔ CLI distinguishes operational errors and invalid flags (404.5233ms)
+✔ CLI writes actual cross-runtime findings and exits one (552.0282ms)
+✔ finds acceptance differences with original input evidence (1.6539ms)
+✔ detects changed output even when both accept (0.296ms)
+✔ compares booleans and numbers by JSON type (0.1716ms)
+✔ ignores object key order, preserves array order (1.0677ms)
+✔ does not compare wording of rejection errors (0.2283ms)
+✔ isolates input mutation from evidence and the other validator (0.4296ms)
+✔ validator crashes are operational errors (0.5312ms)
+✔ rejects missing batch results (0.1962ms)
+✔ rejects non-JSON validator output (0.1987ms)
+✔ requires unique case names (0.1189ms)
+✔ empty corpus reports zero checks without claiming equivalence (0.1249ms)
+✔ rejects invalid comparison configuration before executing validators (0.2197ms)
+✔ rejects malformed or incomplete adapter outcomes (0.3237ms)
+✔ retains a snapshot when callers mutate case metadata during validation (0.1564ms)
+✔ snapshots adapter outcomes before running the other validator (0.1459ms)
+✔ distinguishes missing fields from explicit null (0.1188ms)
+✔ ignores object prototypes and key order within the supported JSON subset (0.168ms)
+✔ treats negative zero as zero (0.0989ms)
+✔ rejects accessors without invoking them (0.205ms)
+✔ rejects non-enumerable fields, symbols and decorated arrays (0.2559ms)
+✔ rejects inputs that would silently change during transport (0.3069ms)
+✔ real Zod and Pydantic reproduce the documented cross-runtime differences (497.6068ms)
+✔ explicitly aligned strict schemas agree on the same corpus (298.1272ms)
+✔ README custom-schema snippets match the shipped, typechecked examples (2.127ms)
+✔ README custom-schema example produces its documented result (498.7271ms)
+✔ documentation links resolve to files included in the repository (7.5121ms)
+✔ real Pydantic JSON-mode coercion, rejection and extra-field stripping (342.2058ms)
+✔ missing Python executable is an operational failure (7.3469ms)
+✔ missing schema fails rather than becoming a validation rejection (258.7434ms)
+✔ missing exported symbol is an operational failure (287.1384ms)
+✔ bounded Python execution terminates a stuck schema (220.2465ms)
+✔ Python adapter validates options including the supported timer range (0.6995ms)
+✔ Python adapter rejects unsupported inputs before JSON transport (0.2674ms)
+✔ Pydantic serializers execute exactly once for each accepted input (266.3494ms)
+✔ Python import and validation print statements do not corrupt the protocol (255.255ms)
+✔ Python custom validator implementation errors are operational failures (250.048ms)
+✔ Python non-finite serialized outputs fail instead of silently becoming null (245.5569ms)
+✔ Python response output limits terminate excessively noisy schemas (655.5789ms)
+✔ Zod adapter forwards async schema results and failures (2.1161ms)
+✔ real asynchronous Zod transforms are awaited (1.8161ms)
+✔ Zod adapter rejects non-JSON inputs and successful outputs when used directly (1.1353ms)
+✔ Zod adapter does not hide exceptions from refinements (0.1739ms)
+ℹ tests 45
+ℹ suites 0
+ℹ pass 45
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2958.5612
+ℹ start of coverage report
+ℹ ------------------------------------------------------------
+ℹ file        | line % | branch % | funcs % | uncovered lines
+ℹ ------------------------------------------------------------
+ℹ src         |        |          |         | 
+ℹ  cli.ts     | 100.00 |    66.67 |  100.00 | 
+ℹ  compare.ts | 100.00 |   100.00 |  100.00 | 
+ℹ  index.ts   | 100.00 |   100.00 |  100.00 | 
+ℹ  json.ts    | 100.00 |   100.00 |  100.00 | 
+ℹ  outcome.ts | 100.00 |   100.00 |  100.00 | 
+ℹ  python.ts  | 100.00 |    90.32 |  100.00 | 
+ℹ  zod.ts     | 100.00 |   100.00 |  100.00 | 
+ℹ ------------------------------------------------------------
+ℹ all files   | 100.00 |    97.32 |  100.00 | 
+ℹ ------------------------------------------------------------
+ℹ end of coverage report
+
+
+=== Disagreement demo (exit 1; expected 1) ===
+
+> contract-probe@0.1.1 demo
+> node src/cli.ts examples/config.ts --out reports/demo.json
+
+8 cases: 3 agreements, 5 differences
+
+[output] false as text
+  input: {"enabled":"false","count":"2"}
+  Zod: {"success":true,"value":{"enabled":true,"count":2}}
+  Pydantic: {"success":true,"value":{"enabled":false,"count":2}}
+
+[output] zero as text
+  input: {"enabled":"0","count":2}
+  Zod: {"success":true,"value":{"enabled":true,"count":2}}
+  Pydantic: {"success":true,"value":{"enabled":false,"count":2}}
+
+[acceptance] arbitrary text
+  input: {"enabled":"hello","count":2}
+  Zod: {"success":true,"value":{"enabled":true,"count":2}}
+  Pydantic: {"success":false,"errors":[{"type":"bool_parsing","loc":["enabled"],"msg":"Input should be a valid boolean, unable to interpret input","input":"hello"}]}
+
+[acceptance] empty numeric text
+  input: {"enabled":true,"count":""}
+  Zod: {"success":true,"value":{"enabled":true,"count":0}}
+  Pydantic: {"success":false,"errors":[{"type":"int_parsing","loc":["count"],"msg":"Input should be a valid integer, unable to parse string as an integer","input":""}]}
+
+[acceptance] null numeric value
+  input: {"enabled":true,"count":null}
+  Zod: {"success":true,"value":{"enabled":true,"count":0}}
+  Pydantic: {"success":false,"errors":[{"type":"int_type","loc":["count"],"msg":"Input should be a valid integer","input":null}]}
+
+
+=== Aligned demo (exit 0; expected 0) ===
+
+> contract-probe@0.1.1 demo:aligned
+> node src/cli.ts examples/aligned-config.ts --out reports/aligned.json
+
+8 cases: 8 agreements, 0 differences
+
+
+=== README custom-schema CLI example (exit 1; expected 1) ===
+2 cases: 1 agreements, 1 differences
+
+[output] text boolean
+  input: {"enabled":"false"}
+  Zod: {"success":true,"value":{"enabled":true}}
+  Pydantic: {"success":true,"value":{"enabled":false}}

@@ -1,0 +1,27 @@
+{
+  "name": "contract-probe",
+  "version": "0.1.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Find acceptance and normalized-output differences between JSON validators.",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "test:coverage": "node --experimental-test-coverage --test-coverage-include=src/**/*.ts --test test/*.test.ts",
+    "test": "node --test test/*.test.ts",
+    "demo": "node src/cli.ts examples/config.ts --out reports/demo.json",
+    "demo:aligned": "node src/cli.ts examples/aligned-config.ts --out reports/aligned.json"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "5.9.3"
+  }
+}
