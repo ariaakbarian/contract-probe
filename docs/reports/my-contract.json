@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "validators": {
+    "left": "Zod",
+    "right": "Pydantic"
+  },
+  "total": 2,
+  "agreements": 1,
+  "findings": [
+    {
+      "caseName": "text boolean",
+      "input": {
+        "enabled": "false"
+      },
+      "kind": "output",
+      "left": {
+        "success": true,
+        "value": {
+          "enabled": true
+        }
+      },
+      "right": {
+        "success": true,
+        "value": {
+          "enabled": false
+        }
+      }
+    }
+  ]
+}

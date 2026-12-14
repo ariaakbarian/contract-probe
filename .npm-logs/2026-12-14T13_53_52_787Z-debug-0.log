@@ -1,0 +1,44 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.17.0
+2 info using node@v24.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\University\libs\contract-probe-github\.npmrc
+5 silly config load:file:C:\Users\Aria\.npmrc
+6 silly config load:file:C:\Users\Aria\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--offline" "--cache" "D:\\workspace\\contract-probe-npm-cache" "--logs-dir" "D:\\University\\libs\\contract-probe-github\\.npm-logs" "--ignore-scripts" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\University\libs\contract-probe-github\.npm-logs\2026-12-14T13_53_52_787Z-
+10 verbose logfile D:\University\libs\contract-probe-github\.npm-logs\2026-12-14T13_53_52_787Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @types/node@24.19.2
+15 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 25ms (cache stale)
+17 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11240756 disposed:false
+18 silly fetch manifest typescript@5.9.3
+19 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/typescript 27ms (cache stale)
+21 silly packumentCache full:https://registry.npmjs.org/typescript set size:15988755 disposed:false
+22 silly placeDep ROOT @types/node@24.19.2 OK for: contract-probe@0.1.1 want: 24.19.2
+23 silly placeDep ROOT typescript@5.9.3 OK for: contract-probe@0.1.1 want: 5.9.3
+24 silly fetch manifest undici-types@>=7.24.0 <7.24.7
+25 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/undici-types 4ms (cache stale)
+27 silly packumentCache full:https://registry.npmjs.org/undici-types set size:305647 disposed:false
+28 silly placeDep ROOT undici-types@7.24.6 OK for: @types/node@24.19.2 want: >=7.24.0 <7.24.7
+29 silly reify moves {}
+30 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-24.19.2.tgz 0ms (cache hit)
+31 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 0ms (cache hit)
+32 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 0ms (cache hit)
+33 http cache zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 0ms (cache hit)
+34 silly ADD node_modules/undici-types
+35 silly ADD node_modules/typescript
+36 silly ADD node_modules/@types/node
+37 silly ADD node_modules/zod
+38 verbose cwd D:\University\libs\contract-probe-github
+39 verbose os Windows_NT 10.0.26300
+40 verbose node v24.19.0
+41 verbose npm  v11.17.0
+42 verbose exit 0
+43 info ok

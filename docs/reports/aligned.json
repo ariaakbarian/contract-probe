@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "validators": {
+    "left": "Zod",
+    "right": "Pydantic"
+  },
+  "total": 8,
+  "agreements": 8,
+  "findings": []
+}

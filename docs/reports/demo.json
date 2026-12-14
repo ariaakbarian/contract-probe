@@ -1,0 +1,139 @@
+{
+  "formatVersion": 1,
+  "validators": {
+    "left": "Zod",
+    "right": "Pydantic"
+  },
+  "total": 8,
+  "agreements": 3,
+  "findings": [
+    {
+      "caseName": "false as text",
+      "input": {
+        "enabled": "false",
+        "count": "2"
+      },
+      "kind": "output",
+      "left": {
+        "success": true,
+        "value": {
+          "enabled": true,
+          "count": 2
+        }
+      },
+      "right": {
+        "success": true,
+        "value": {
+          "enabled": false,
+          "count": 2
+        }
+      }
+    },
+    {
+      "caseName": "zero as text",
+      "input": {
+        "enabled": "0",
+        "count": 2
+      },
+      "kind": "output",
+      "left": {
+        "success": true,
+        "value": {
+          "enabled": true,
+          "count": 2
+        }
+      },
+      "right": {
+        "success": true,
+        "value": {
+          "enabled": false,
+          "count": 2
+        }
+      }
+    },
+    {
+      "caseName": "arbitrary text",
+      "input": {
+        "enabled": "hello",
+        "count": 2
+      },
+      "kind": "acceptance",
+      "left": {
+        "success": true,
+        "value": {
+          "enabled": true,
+          "count": 2
+        }
+      },
+      "right": {
+        "success": false,
+        "errors": [
+          {
+            "type": "bool_parsing",
+            "loc": [
+              "enabled"
+            ],
+            "msg": "Input should be a valid boolean, unable to interpret input",
+            "input": "hello"
+          }
+        ]
+      }
+    },
+    {
+      "caseName": "empty numeric text",
+      "input": {
+        "enabled": true,
+        "count": ""
+      },
+      "kind": "acceptance",
+      "left": {
+        "success": true,
+        "value": {
+          "enabled": true,
+          "count": 0
+        }
+      },
+      "right": {
+        "success": false,
+        "errors": [
+          {
+            "type": "int_parsing",
+            "loc": [
+              "count"
+            ],
+            "msg": "Input should be a valid integer, unable to parse string as an integer",
+            "input": ""
+          }
+        ]
+      }
+    },
+    {
+      "caseName": "null numeric value",
+      "input": {
+        "enabled": true,
+        "count": null
+      },
+      "kind": "acceptance",
+      "left": {
+        "success": true,
+        "value": {
+          "enabled": true,
+          "count": 0
+        }
+      },
+      "right": {
+        "success": false,
+        "errors": [
+          {
+            "type": "int_type",
+            "loc": [
+              "count"
+            ],
+            "msg": "Input should be a valid integer",
+            "input": null
+          }
+        ]
+      }
+    }
+  ]
+}
